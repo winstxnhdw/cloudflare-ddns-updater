@@ -12,7 +12,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.12",
-    "@effect/tsgo": "0.79.0",
+    "@effect/tsgo": "0.80.0",
     "@types/bun": "latest"
   },
   "peerDependencies": {
