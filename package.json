@@ -5,9 +5,9 @@
     "compile": "bun scripts/compile.ts"
   },
   "dependencies": {
-    "@effect/platform-bun": "4.2.2",
+    "@effect/platform-bun": "4.2.3",
     "cloudflare": "^7.5.0",
-    "effect": "^4.2.2",
+    "effect": "^4.2.3",
     "tslib": "^2.9.1"
   },
   "devDependencies": {
